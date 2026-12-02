@@ -66,10 +66,10 @@ Do these steps in order. Ask me before you do anything that I cannot undo, and b
    - plugins/<slug>/.mcp.json: our server name and URL. Use type "http" for Streamable HTTP. Add userConfig only if the server needs a key.
    - plugins/<slug>/.claude-plugin/icon.png: our icon.
    - plugins/<slug>/skills/: one skill named for the main task (for example find-a-cruise). Its description says when to use it, with the nouns, tasks and occasions from the keywords. Its body gives the order of the tool calls, what to show the user, and the limits: what the tools cannot do, and "do not invent results".
-   - plugins/<slug>/README.md: what it does with 2 example questions, what it cannot do, what is in the plugin (server URL and each tool), "Your data" (what we get, what we keep and for how long, what we never get), example prompts, install and links. Keep the structure of the example.
+   - plugins/<slug>/README.md: what it does with 2 example questions, what is in the plugin (server URL and each tool), example prompts, install, links, and a short "Your data" section at the end (what the plugin sends to our server and to no other place, and what we never get). Keep the structure of the example.
    - .claude-plugin/marketplace.json: name, owner, description, and one plugin entry with source, description, a category (one lowercase word, such as travel) and 6 to 10 tags.
    - README.md at the root: our names and URLs. Remove the "Template" note at the top.
-   - LICENSE files: our company name and the current year. Ask me if we do not want MIT.
+   - license: keep "MIT" in plugin.json. Do not add a LICENSE file.
    - Delete TEMPLATE.md. Keep SUBMITTING.md.
    Then search the repository for "example" and make sure that nothing is left from the example.
 

@@ -41,4 +41,4 @@ claude mcp add --transport http example-brand https://mcp.example.com/mcp
 
 ## License
 
-[MIT](LICENSE)
+MIT (set in `plugins/example-brand/.claude-plugin/plugin.json`)
