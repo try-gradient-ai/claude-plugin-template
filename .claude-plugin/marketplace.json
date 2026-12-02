@@ -1,0 +1,27 @@
+{
+  "name": "example-brand",
+  "owner": {
+    "name": "Example Brand",
+    "email": "support@example.com",
+    "url": "https://www.example.com"
+  },
+  "description": "The Example Brand plugin for Claude: find, compare and book cooking classes.",
+  "plugins": [
+    {
+      "name": "example-brand",
+      "source": "./plugins/example-brand",
+      "description": "Find and compare cooking classes near you by cuisine, date, skill level and price, then get a link to book on example.com.",
+      "category": "lifestyle",
+      "tags": [
+        "cooking classes",
+        "culinary classes",
+        "baking classes",
+        "book a cooking class",
+        "date night",
+        "team building",
+        "gift experience",
+        "Example Brand"
+      ]
+    }
+  ]
+}

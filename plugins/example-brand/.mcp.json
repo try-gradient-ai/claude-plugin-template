@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "example-brand": {
+      "type": "http",
+      "url": "https://mcp.example.com/mcp"
+    }
+  }
+}
