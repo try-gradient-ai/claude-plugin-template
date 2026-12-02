@@ -59,7 +59,7 @@ After you submit, the directory scans the newest commit on the tracked branch: v
 ### README and license
 
 - [ ] **The plugin folder has a `README.md` of 40 words or more** (words in code blocks do not count).
-- [ ] **The plugin folder has a `LICENSE` file,** or `plugin.json` has `license`. This template has both.
+- [ ] **`plugin.json` has `license`** (an SPDX identifier such as `MIT`), or the plugin folder has a `LICENSE` file. This template uses the field.
 
 ### MCP server
 
